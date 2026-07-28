@@ -1,0 +1,51 @@
+{
+  "name": "agency-opportunity-radar",
+  "version": "0.1.0",
+  "description": "MCP server that finds evidence-backed opportunities for digital agencies.",
+  "type": "module",
+  "bin": {
+    "agency-opportunity-radar": "dist/server.js"
+  },
+  "files": [
+    "dist",
+    "examples",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "check": "npm run typecheck && npm run test && npm run build",
+    "dev": "tsx src/server.ts",
+    "start": "node dist/server.js",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc -p tsconfig.json --noEmit && tsc -p tsconfig.test.json"
+  },
+  "keywords": [
+    "mcp",
+    "digital-agency",
+    "website-audit",
+    "seo",
+    "opportunity-research"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.30.0",
+    "better-sqlite3": "13.0.1",
+    "cheerio": "1.2.0",
+    "ipaddr.js": "2.4.0",
+    "robots-parser": "3.0.1",
+    "undici": "8.9.0",
+    "zod": "4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "24.1.0",
+    "@types/better-sqlite3": "7.6.13",
+    "tsx": "4.20.3",
+    "typescript": "7.0.2",
+    "vitest": "4.1.10"
+  }
+}

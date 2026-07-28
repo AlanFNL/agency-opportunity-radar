@@ -1,0 +1,33 @@
+{
+  "name": "Harbor Web Works",
+  "services": [
+    {
+      "id": "website-modernization",
+      "name": "Website Modernization",
+      "description": "Design-system and frontend modernization for established service businesses.",
+      "capabilities": [
+        "web development",
+        "performance",
+        "accessibility",
+        "CMS implementation",
+        "UX design"
+      ],
+      "exclusions": [
+        "ecommerce replatforming",
+        "native mobile apps"
+      ]
+    }
+  ],
+  "targetMarkets": [
+    "professional services",
+    "healthcare suppliers"
+  ],
+  "targetLocations": [
+    "United States"
+  ],
+  "preferredCompanySizes": [
+    "51-200 employees",
+    "201-500 employees"
+  ],
+  "minimumOpportunityScore": 50
+}

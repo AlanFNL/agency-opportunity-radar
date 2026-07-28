@@ -1,0 +1,62 @@
+{
+  "name": "Southbound Digital",
+  "services": [
+    {
+      "id": "technical-seo",
+      "name": "Technical SEO",
+      "description": "Search-focused technical audits and implementation for public marketing websites.",
+      "capabilities": [
+        "crawl diagnostics",
+        "metadata and canonical remediation",
+        "structured data",
+        "JavaScript SEO"
+      ],
+      "exclusions": [
+        "backlink acquisition",
+        "reputation management"
+      ]
+    },
+    {
+      "id": "web-performance",
+      "name": "Web Performance Engineering",
+      "description": "Frontend performance and mobile experience improvements.",
+      "capabilities": [
+        "Core Web Vitals",
+        "responsive frontend development",
+        "image optimization",
+        "accessibility"
+      ]
+    },
+    {
+      "id": "conversion-ux",
+      "name": "Conversion UX",
+      "description": "Evidence-led improvement of public conversion paths.",
+      "capabilities": [
+        "conversion research",
+        "UX design",
+        "form optimization",
+        "analytics planning"
+      ],
+      "exclusions": [
+        "regulated financial advice",
+        "checkout platform migrations"
+      ]
+    }
+  ],
+  "targetMarkets": [
+    "B2B fintech",
+    "professional services",
+    "SaaS"
+  ],
+  "targetLocations": [
+    "Argentina",
+    "Uruguay",
+    "Chile"
+  ],
+  "preferredCompanySizes": [
+    "11-50 employees",
+    "51-200 employees"
+  ],
+  "minimumOpportunityScore": 55,
+  "notes": "Prefer bounded projects with a measurable technical or conversion problem."
+}

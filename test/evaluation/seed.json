@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "reviewedSites": [],
+  "requiredRecordShape": {
+    "url": "https://public-business.example/",
+    "reviewedAt": "ISO-8601 timestamp",
+    "expectedHighConfidenceFindings": [],
+    "knownFalsePositives": [],
+    "requiresHumanJudgment": [],
+    "mustRemainInconclusive": [
+      "traffic",
+      "revenue impact",
+      "budget",
+      "willingness to buy"
+    ]
+  }
+}

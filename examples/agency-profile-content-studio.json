@@ -1,0 +1,32 @@
+{
+  "name": "Northstar Content Studio",
+  "services": [
+    {
+      "id": "seo-content",
+      "name": "SEO Content Systems",
+      "description": "Search strategy, page templates, and editorial production.",
+      "capabilities": [
+        "content strategy",
+        "on-page SEO",
+        "information architecture",
+        "editorial operations"
+      ],
+      "exclusions": [
+        "custom application development",
+        "paid acquisition"
+      ]
+    }
+  ],
+  "targetMarkets": [
+    "B2B software",
+    "climate technology"
+  ],
+  "targetLocations": [
+    "United Kingdom",
+    "Ireland"
+  ],
+  "preferredCompanySizes": [
+    "11-50 employees"
+  ],
+  "minimumOpportunityScore": 60
+}

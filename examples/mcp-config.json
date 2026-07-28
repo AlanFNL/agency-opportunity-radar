@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "agency-opportunity-radar": {
+      "command": "node",
+      "args": [
+        "/absolute/path/to/agency-opportunity-radar/dist/server.js"
+      ],
+      "env": {
+        "RADAR_DATABASE_PATH": "/absolute/path/to/radar-data/opportunities.db",
+        "RADAR_EXPORT_ROOT": "/absolute/path/to/radar-data/exports"
+      }
+    }
+  }
+}

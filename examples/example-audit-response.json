@@ -1,0 +1,159 @@
+{
+  "id": "opportunity_example_fintech",
+  "candidate": {
+    "id": "candidate_example_fintech",
+    "name": "Río Ledger",
+    "website": "https://rio-ledger.example/",
+    "canonicalUrl": "https://rio-ledger.example/",
+    "provider": "manual",
+    "query": "fintech websites in Argentina",
+    "location": "Argentina",
+    "discoveredAt": "2026-07-27T14:00:00.000Z",
+    "evidence": [
+      {
+        "id": "evidence_discovery_example",
+        "kind": "search",
+        "sourceUrl": "https://rio-ledger.example/",
+        "observedAt": "2026-07-27T14:00:00.000Z",
+        "summary": "Website supplied explicitly for manual discovery.",
+        "value": true,
+        "status": "observed"
+      }
+    ]
+  },
+  "agencyProfileId": "agency_southbound_example",
+  "serviceIds": [
+    "technical-seo",
+    "web-performance"
+  ],
+  "auditDepth": "quick",
+  "auditedAt": "2026-07-27T14:02:00.000Z",
+  "pagesInspected": [
+    {
+      "url": "https://rio-ledger.example/",
+      "statusCode": 200,
+      "contentType": "text/html; charset=utf-8",
+      "title": "Río Ledger",
+      "fetchedAt": "2026-07-27T14:01:58.000Z",
+      "byteLength": 48231
+    }
+  ],
+  "evidence": [
+    {
+      "id": "evidence_discovery_example",
+      "kind": "search",
+      "sourceUrl": "https://rio-ledger.example/",
+      "observedAt": "2026-07-27T14:00:00.000Z",
+      "summary": "Website supplied explicitly for manual discovery.",
+      "value": true,
+      "status": "observed"
+    },
+    {
+      "id": "evidence_http_example",
+      "kind": "http",
+      "sourceUrl": "https://rio-ledger.example/",
+      "observedAt": "2026-07-27T14:01:58.000Z",
+      "summary": "Page returned HTTP 200.",
+      "value": 200,
+      "unit": "HTTP status",
+      "status": "observed"
+    },
+    {
+      "id": "evidence_meta_example",
+      "kind": "html",
+      "sourceUrl": "https://rio-ledger.example/",
+      "observedAt": "2026-07-27T14:01:58.000Z",
+      "summary": "No non-empty meta description was found.",
+      "value": false,
+      "selector": "meta[name=\"description\"]",
+      "status": "observed"
+    }
+  ],
+  "signals": [
+    {
+      "id": "signal_meta_description_example",
+      "category": "technical_seo",
+      "title": "Missing meta description",
+      "description": "The inspected homepage has no non-empty meta description.",
+      "severity": 3,
+      "confidence": 0.99,
+      "serviceIds": [
+        "technical-seo"
+      ],
+      "evidenceIds": [
+        "evidence_meta_example"
+      ],
+      "remediationHint": "Add a page-specific meta description."
+    }
+  ],
+  "score": {
+    "need": 60,
+    "agencyFit": 90,
+    "doability": 80,
+    "likelyImpact": 60,
+    "confidence": 80,
+    "overall": 73.5,
+    "reasons": [
+      {
+        "dimension": "need",
+        "contribution": 18,
+        "explanation": "One high-confidence search signal is present on the homepage.",
+        "signalIds": [
+          "signal_meta_description_example"
+        ]
+      },
+      {
+        "dimension": "agencyFit",
+        "contribution": 22.5,
+        "explanation": "The signal maps directly to the declared technical SEO service.",
+        "signalIds": [
+          "signal_meta_description_example"
+        ]
+      },
+      {
+        "dimension": "doability",
+        "contribution": 16,
+        "explanation": "The observed remediation is bounded to a public-page metadata template.",
+        "signalIds": [
+          "signal_meta_description_example"
+        ]
+      },
+      {
+        "dimension": "likelyImpact",
+        "contribution": 9,
+        "explanation": "Impact is directional and search-related; no traffic or revenue value is inferred.",
+        "signalIds": [
+          "signal_meta_description_example"
+        ]
+      },
+      {
+        "dimension": "confidence",
+        "contribution": 8,
+        "explanation": "The observation is direct, but only one page was inspected.",
+        "signalIds": [
+          "signal_meta_description_example"
+        ]
+      }
+    ]
+  },
+  "scoringConfig": {
+    "version": "deterministic-v1",
+    "weights": {
+      "need": 0.3,
+      "agencyFit": 0.25,
+      "doability": 0.2,
+      "likelyImpact": 0.15,
+      "confidence": 0.1
+    }
+  },
+  "nextInvestigations": [
+    "Confirm whether the metadata issue repeats across high-value public templates.",
+    "Review additional high-value pages before estimating the breadth of work."
+  ],
+  "limitations": [
+    "Only one HTML page was inspected; site-wide conclusions have lower confidence.",
+    "This audit does not infer traffic, revenue, budget, or willingness to buy.",
+    "No form was submitted and no external system was changed."
+  ],
+  "failedChecks": []
+}
